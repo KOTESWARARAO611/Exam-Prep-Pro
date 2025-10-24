@@ -1,0 +1,50 @@
+Note: Change DB credentials with your own User id and password.
+      AND check each CONTROLLER and DAO. 
+
+1.CREATE DATABASE codegnan;
+
+2.USE codegnan;
+
+3.CREATE TABLE batchdate (
+    batch VARCHAR(10) NULL,
+    date VARCHAR(10) NULL
+    );
+
+4.CREATE TABLE batchdatetime (
+    batch VARCHAR(10) NULL,
+    date VARCHAR(10) NULL,
+    time INT NULL
+    );
+
+5.CREATE TABLE mentorlogin (
+    slno INT NOT NULL AUTO_INCREMENT,
+    idno VARCHAR(10) NULL,
+    password VARCHAR(10) NULL,
+    name VARCHAR(30) NULL,
+    PRIMARY KEY (slno)
+    );
+
+6.CREATE TABLE permission (
+    idno VARCHAR(20) NULL,
+    permission VARCHAR(5) NULL DEFAULT 'no'
+    );
+
+7.CREATE TABLE registration (
+    sl_no INT NOT NULL AUTO_INCREMENT,
+    username VARCHAR(30) NULL,
+    idno VARCHAR(20) NULL,
+    batchno VARCHAR(10) NULL,
+    password VARCHAR(20) NULL,
+    PRIMARY KEY (sl_no)
+    );
+
+8.CREATE TABLE result (
+    idno VARCHAR(20) NULL,
+    batch VARCHAR(20) NULL,
+    obtainedmarks INT NULL,
+    totalmarks INT NULL,
+    examdate VARCHAR(15) NULL
+    );
+
+
+
